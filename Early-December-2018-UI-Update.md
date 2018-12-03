@@ -3,6 +3,9 @@
 ## Sitewide
 * Specimen Darwin Core triplets are separated by colons instead of dashes.
 
+## Taxonomy browse page
+* The right-hand column listing specimens now shows the overall taxon name to which the specimens belong, the number of species nested in that taxon, and the number of specimens associated with that taxon. 
+
 ## Public specimen page
 * Published media groups with 0 media files were previously not displayed here. Now these media groups should appear.
 * Slight style changes have been made to make this and the public media group pages more consistent.
