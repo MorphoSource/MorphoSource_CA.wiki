@@ -18,6 +18,7 @@
 * The look and feel of this page has been slightly revamped so that an empty media group looks more similar to a media group with media files.
 * Buttons have been moved for more consistent interaction, including moving “Download all media”, "Request access to media", etc. buttons to the top of the page.
 * Users requesting to download media (with restricted downloading) have a 50 character minimum on their requests.
+* Media files no longer scroll in their own frame, but extend the page when there are enough media files present.
 * Slight style changes have been made to make this and the public specimen pages more consistent.
 
 ## Manage all download requests page
