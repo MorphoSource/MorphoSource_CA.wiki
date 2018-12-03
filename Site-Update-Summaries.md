@@ -1,3 +1,3 @@
-This page lists summaries of major site updates in chronological order. These updates are not intended to be an exhaustive log of changes to the repository. Rather, these summaries will describe occasional significant changes. Interested parties are welcome to check the MorphoSource commit log for a full record of all changes made to the codebase.
+This page lists summaries of major site updates in chronological order. These updates are not intended to be an exhaustive log of changes to the repository. Rather, these summaries will describe occasional significant changes. Interested parties are welcome to check the [commit log](https://github.com/MorphoSource/MorphoSource_CA/commits/master) for a full record of all changes made to the codebase.
 
 [Early December 2018 UI Update](https://github.com/MorphoSource/MorphoSource_CA/wiki/Early-December-2018-UI-Update)
